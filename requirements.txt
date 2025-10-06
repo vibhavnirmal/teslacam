@@ -1,0 +1,2 @@
+# This project relies solely on the system FFmpeg binary.
+# No Python package dependencies are required.
